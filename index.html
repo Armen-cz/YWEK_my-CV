@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- "!" + enter vytvoří základní strukuturu -->
+    <!-- Chceme nadpis, text, odkaz a obrázek -->
+     <!-- Najít se něco ohledně <div> a "flex-box" -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Králič CV</title>
+    <link rel="stylesheet" href="./styles.css"/>
+
+</head>
+
+<body>
+    <button id="bgButton">Switch color theme</button>
+    <div class="rounder-rectangle">
+        <div class="main-header">
+            <h1>Bc. Adam Králič</h1>
+            <p><b>Email:</b> <i>adam.kralic@student.cvut.cz</i> | Praha, Česká Republika</p>
+        </div>
+        <hr>
+        <div class="container">
+            <div class="work-opportunities">   
+                <h3 style="display: block; text-align: center"> Dosavadní pracovní zkušenosti</h3>
+                <ul style="list-style-type:disc">
+                    <li>KVIFF, ročník 56</li>
+                    <li>GPH 2023-doteď</li>
+                    <li>MCDonald's - asi týden v roce 2023 </li>
+                    <li>Koupaliště Michal 2020-2022</li>
+                    <li>Práce u strejdy ve skladu 2019-2020</li>
+                </ul>
+            </div>
+            <div class="language-knowledge">
+                <h3 style="display: block; text-align: center"> Jazyky </h3>
+                <ul style="list-style-type:disc">
+                    <li><b>Angličtina: </b>C1</li>
+                    <li><b>Němčina: </b>B1</li>
+                    <li><b>Španělština: </b>A2</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="study">
+            <h3 style="display: block; text-align: center"> Studium </h3>
+            <ul style="list-style-type:disc">
+                <li><b>středoškolské vzdělání:</b> Gymnázium Sokolov a Krajské vzdělávací centrum</li>
+                <li><b>bakalářské studium:</b> Fakulta stavební ČVUT v Praze | <b>obor:</b> Geodézie a kartogarfie</li>
+                <li><b>magisterské studium:</b> Fakulta stavební ČVUT v Praze | <b>specializace:</b> Geomatika</li>
+            </ul>
+        </div>
+        <hr>
+        <div class="bc-section">
+            <h2 class="bp-nadpis">Bakalářská práce</h2>
+            <p><b>Odkaz: <a href="https://dspace.cvut.cz/entities/publication/fb5aa8f5-7074-4332-8bec-380a8a624a95" target="_blank" style="color: #0092fb; text-decoration: none;">Analýza kartografických zobrazení Evropy</a></b></p>
+            <img src="./images/bp_image.png" width="80%" >
+        </div>
+        <hr>
+        <div class="ing-section">
+            <h2 class="bp-nadpis">Budoucí diplomová práce</h2>
+            <p> To be done...</p>
+        </div>
+        <hr>  
+        <div class="map">        
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d971.7419056703802!2d14.388506208991975!3d50.103168654328734!2m3!1f338.1923076923075!2f13.088543703202632!3f0!3m2!1i1024!2i768!4f35!5e1!3m2!1scs!2scz!4v1771504444698!5m2!1scs!2scz" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></body>      
+        </div>
+        <!--   
+        <ul id="mujseznam" style="color:blue">
+        </ul>
+        
+        <button onclick="prebarvi()">Klikni na mě</button>
+        
+
+        <script> 
+            function prebarvi(){
+            var vstup = document.getElementById('bp-nadpis');
+            vstup.style = "color:blue";
+            }
+        </script>
+        -->
+        <script src="script.js" defer> </script>
+    </div>
+</html>
