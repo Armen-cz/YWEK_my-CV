@@ -18,10 +18,15 @@ for (let prvek of dovednosti){
 */
 const button = document.getElementById("bgButton");
 const box = document.querySelector(".rounder-rectangle");
-const header = document.querySelector("h1")
+const header2 = document.querySelectorAll(".bp-nadpis");
+const header = document.querySelector("h1");
+console.log(header2);
 
 button.addEventListener("click", function () {
     document.body.classList.toggle("dark-bg");
     box.classList.toggle("second-color");
+    header2.forEach(h2 => {
+        h2.classList.toggle("dark-mode");
+    });
     header.classList.toggle("dark-mode");
 });

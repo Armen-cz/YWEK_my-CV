@@ -46,11 +46,10 @@ h1.dark-mode {
 
 .bp-nadpis{
   color: #2d5ca1;
-  text-shadow: 2px 2px 5px #303030;
 }
 
-.dp-nadpis{
-  color: purple;
+.bp-nadpis.dark-mode {
+  color: #849cbf
 }
 
 .main-header{
@@ -109,7 +108,7 @@ opacity:0.6;
     height: 300px;
     border-radius: 15px;
     overflow: hidden; /* keeps iframe inside rounded corners */
-    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.4), 0 8px 24px 0 rgba(0, 0, 0, 0.4);
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.3), 0 8px 24px 0 rgba(0, 0, 0, 0.3);
     margin: 0 auto;
 }
 
@@ -124,5 +123,5 @@ opacity:0.6;
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.4), 0 8px 24px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: 5px 5px 16px 0 rgba(0, 0, 0, 0.2), 0 0px 20px 8px rgba(0, 0, 0, 0.1);
 }
